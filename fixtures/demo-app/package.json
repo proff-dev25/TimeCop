@@ -1,0 +1,6 @@
+{
+  "name": "timecop-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliberately broken time-handling fixture for TimeCop's golden scan."
+}

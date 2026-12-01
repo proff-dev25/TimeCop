@@ -1,0 +1,29 @@
+{
+  "name": "timecop",
+  "version": "0.2.0",
+  "description": "Time & timezone correctness auditor for TypeScript — ambiguous parsing, local-midnight boundaries, offset arithmetic, locale drift and ISO-string equality, flagged with fixes.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "timecop": "bin/timecop.mjs"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server/index.ts",
+    "cli": "tsx src/cli/index.ts",
+    "typecheck": "bunx tsc --noEmit",
+    "demo": "tsx src/cli/index.ts demo"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
